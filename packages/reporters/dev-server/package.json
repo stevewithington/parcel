@@ -26,9 +26,9 @@
     "serve-handler": "^6.0.0",
     "connect": "^3.7.0",
     "ejs": "^2.6.1",
-    "http-proxy-middleware": "^0.19.1",
+    "http-proxy-middleware": "^3.0.7",
     "nullthrows": "^1.1.1",
-    "ws": "^6.2.0"
+    "ws": "^5.2.5"
   },
   "devDependencies": {
     "@parcel/babel-preset": "2.0.0-beta.1",
